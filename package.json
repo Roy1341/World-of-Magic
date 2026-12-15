@@ -1,0 +1,11 @@
+{
+  "name": "world-of-magic",
+  "version": "2.1.0-phase.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8080 -d dist",
+    "build": "python make-offline.py"
+  }
+}
